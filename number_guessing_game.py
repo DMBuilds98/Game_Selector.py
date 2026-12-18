@@ -1,10 +1,10 @@
 def number_guessing_game():
     import random
 
-    print("Welcome to Number Guessing Game.\n")
+    print("Welcome to Number Guessing Game.")
 
     while True:
-        print("Please select a difficulty: \n")
+        print("Please select a difficulty: ")
         print("1.Easy (1-5)")
         print("2.Medium (1-10)")
         print("3.Hard (1-20)")
@@ -13,12 +13,18 @@ def number_guessing_game():
 
         if level == 1:
             print("\nYou selected Easy level. (1-5)")
+            lowest_number = 1
+            highest_number = 2
             right_number = random.randint(1,5)
         elif level == 2:
             print("\nYou selected Medium level. (1-10)")
+            lowest_number = 1
+            highest_number = 10
             right_number = random.randint(1,10)
         elif level == 3:
             print("\nYou selected Hard level. (1-20)")
+            lowest_number = 1
+            highest_number = 20
             right_number = random.randint(1,20)
         elif level == 4:
             print("You selcted to choose your own difficulty!\n")
@@ -40,6 +46,10 @@ def number_guessing_game():
                 print("Incorrect guess. Try a smaller number.")
             elif guessed_number < right_number:
                 print("Incorrect guess. Try a bigger number. ")
+            if guessed_number > highest_number:
+                print("Invalid range. That number was too high!")
+            elif guessed_number < lowest_number:
+                print("Invalid range. That number was too low!")
             print("Give it another shot!")
             guessed_number = int(input("Guess a number: "))
             counted_guesses += 1
