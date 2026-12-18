@@ -14,7 +14,7 @@ def number_guessing_game():
         if level == 1:
             print("\nYou selected Easy level. (1-5)")
             lowest_number = 1
-            highest_number = 2
+            highest_number = 5
             right_number = random.randint(1,5)
         elif level == 2:
             print("\nYou selected Medium level. (1-10)")
