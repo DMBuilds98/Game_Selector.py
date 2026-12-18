@@ -11,7 +11,11 @@ def number_guessing_game():
         print("4. Choose your own difficulty!: ")
         level = int(input("\nPlease select a level (1-4): "))
 
-        if level == 1:
+        if level > 4 or level < 1:
+            print("Invalid selection. Please choose a valid Level")
+            level = int(input("Please select a level (1-4): "))
+            continue
+        elif level == 1:
             print("\nYou selected Easy level. (1-5)")
             lowest_number = 1
             highest_number = 5
