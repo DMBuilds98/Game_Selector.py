@@ -8,7 +8,8 @@ def number_guessing_game():
         print("1.Easy (1-5)")
         print("2.Medium (1-10)")
         print("3.Hard (1-20)")
-        level = int(input("\nPlease select a level (1-3): "))
+        print("4. Choose your own difficulty!: ")
+        level = int(input("\nPlease select a level (1-4): "))
 
         if level == 1:
             print("\nYou selected Easy level. (1-5)")
@@ -19,7 +20,16 @@ def number_guessing_game():
         elif level == 3:
             print("\nYou selected Hard level. (1-20)")
             right_number = random.randint(1,20)
-        print("I've picked a number for you to guess!")
+        elif level == 4:
+            print("You selcted to choose your own difficulty!\n")
+            lowest_number = int(input("Select the lowest possible number: "))
+            highest_number = int(input("Select the highest possible number: "))
+            if lowest_number >= highest_number:
+                print("Invalid range. Try again.")
+            else:
+                right_number = random.randint(lowest_number, highest_number)
+        print("\nI've picked a number for you to guess!")
+        
 
 
         guessed_number = int(input("Guess a number: "))
@@ -46,4 +56,4 @@ def number_guessing_game():
             break
 
 
-number_guessing_game
+number_guessing_game()
