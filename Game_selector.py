@@ -1,4 +1,4 @@
-from numberguessinggame import number_guessing_game
+from number_guessing_game import number_guessing_game
 from rock_paper_scissors import rock_paper_scissors
 
 
