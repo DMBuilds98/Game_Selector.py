@@ -56,4 +56,4 @@ def number_guessing_game():
             break
 
 
-number_guessing_game()
+number_guessing_game
