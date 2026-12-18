@@ -11,7 +11,7 @@ def rock_paper_scissors():
 
 
     def determine_winner(user_choice, computer_choice):
-        if user_choice == "rock" and computer_choice == "rock":
+        if user_choice == computer_choice:
             result = "draw"
         elif user_choice == "rock" and computer_choice == "scissors":
             result = "You win!"
@@ -59,3 +59,5 @@ def rock_paper_scissors():
     print("Thank you for playing!")
     print(f"Your score: {player_score}")
     print(f"Computer_score: {computer_score}")
+
+rock_paper_scissors
